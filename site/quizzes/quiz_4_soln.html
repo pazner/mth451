@@ -1,0 +1,147 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+<title>MTH 451/551 Quiz 4 Solutions</title>
+<!--Generated on Tue Nov 24 10:59:15 2026 by LaTeXML (version 0.8.8) http://dlmf.nist.gov/LaTeXML/.-->
+
+<link rel="stylesheet" href="LaTeXML.css" type="text/css">
+<link rel="stylesheet" href="ltx-article.css" type="text/css">
+<link rel="stylesheet" href="ltx-ulem.css" type="text/css">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<link rel="stylesheet" href="style.css" type="text/css">
+</head>
+<body>
+<a class="back-link" href="../index.html">[Back to main course page]</a>
+<div class="ltx_page_main">
+<div class="ltx_page_content">
+<article class="ltx_document">
+<div id="p1" class="ltx_para ltx_noindent">
+<p class="ltx_p">MTH 451/551, Fall 2026                                <span class="ltx_text ltx_font_bold" style="font-size:144%;">Solutions
+<br class="ltx_break"></span>Quiz #4, Tue., Nov. 24, 2026</p>
+</div>
+<div id="p2" class="ltx_para ltx_noindent">
+<p class="ltx_p"><span class="ltx_text ltx_font_bold" style="font-size:173%;">1. </span></p>
+<ol id="S0.I1" class="ltx_enumerate">
+<li id="S0.I1.i1" class="ltx_item" style="list-style-type:none;">
+<span class="ltx_tag ltx_tag_item">(a)</span> 
+<div id="S0.I1.i1.p1" class="ltx_para">
+<p class="ltx_p">Let <math id="S0.I1.i1.p1.m1" class="ltx_Math" alttext="[a,b]=[-1,1]" display="inline"><mrow><mrow><mo stretchy="false">[</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo stretchy="false">]</mo></mrow><mo>=</mo><mrow><mo stretchy="false">[</mo><mrow><mo>−</mo><mn>1</mn></mrow><mo>,</mo><mn>1</mn><mo stretchy="false">]</mo></mrow></mrow></math>.
+Derive the interpolatory quadrature <math id="S0.I1.i1.p1.m2" class="ltx_Math" alttext="Q(f)\approx\int_{-1}^{1}f(x)\,dx=I(f)" display="inline"><mrow><mrow><mi>Q</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>f</mi><mo stretchy="false">)</mo></mrow></mrow><mo rspace="0.111em">≈</mo><mrow><msubsup><mo>∫</mo><mrow><mo>−</mo><mn>1</mn></mrow><mn>1</mn></msubsup><mrow><mi>f</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow><mo lspace="0.170em">⁢</mo><mrow><mo rspace="0em">𝑑</mo><mi>x</mi></mrow></mrow></mrow><mo>=</mo><mrow><mi>I</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>f</mi><mo stretchy="false">)</mo></mrow></mrow></mrow></math> with the single quadrature point <math id="S0.I1.i1.p1.m3" class="ltx_Math" alttext="x_{0}=0" display="inline"><mrow><msub><mi>x</mi><mn>0</mn></msub><mo>=</mo><mn>0</mn></mrow></math>.</p>
+</div>
+</li>
+<li id="S0.I1.i2" class="ltx_item" style="list-style-type:none;">
+<span class="ltx_tag ltx_tag_item">(b)</span> 
+<div id="S0.I1.i2.p1" class="ltx_para ltx_noindent">
+<p class="ltx_p">For what <math id="S0.I1.i2.p1.m1" class="ltx_Math" alttext="m" display="inline"><mi>m</mi></math> is it exact on <math id="S0.I1.i2.p1.m2" class="ltx_Math" alttext="\mathbb{P}_{m}" display="inline"><msub><mi>ℙ</mi><mi>m</mi></msub></math>?
+(<span class="ltx_text ltx_font_bold">Hint:</span> check <math id="S0.I1.i2.p1.m3" class="ltx_Math" alttext="\{1,x,x^{2}\}" display="inline"><mrow><mo stretchy="false">{</mo><mn>1</mn><mo>,</mo><mi>x</mi><mo>,</mo><msup><mi>x</mi><mn>2</mn></msup><mo stretchy="false">}</mo></mrow></math>, and explain your answer in terms of bases.)</p>
+</div>
+</li>
+</ol>
+</div>
+<div id="p3" class="ltx_para ltx_noindent">
+<p class="ltx_p"><span class="ltx_text ltx_font_bold" style="font-size:144%;">Solution. </span>
+
+(a) With the single point <math id="p3.m1" class="ltx_Math" alttext="x_{0}=0" display="inline"><mrow><msub><mi>x</mi><mn>0</mn></msub><mo>=</mo><mn>0</mn></mrow></math> (so <math id="p3.m2" class="ltx_Math" alttext="n=0" display="inline"><mrow><mi>n</mi><mo>=</mo><mn>0</mn></mrow></math>), the only Lagrange polynomial is the
+empty product, <math id="p3.m3" class="ltx_Math" alttext="\ell_{0}(x)=1" display="inline"><mrow><mrow><msub><mi mathvariant="normal">ℓ</mi><mn>0</mn></msub><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mn>1</mn></mrow></math>.
+The interpolating polynomial <math id="p3.m4" class="ltx_Math" alttext="p\in\mathbb{P}_{0}" display="inline"><mrow><mi>p</mi><mo>∈</mo><msub><mi>ℙ</mi><mn>0</mn></msub></mrow></math> is the constant <math id="p3.m5" class="ltx_Math" alttext="p(x)=f(0)" display="inline"><mrow><mrow><mi>p</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mrow><mi>f</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mn>0</mn><mo stretchy="false">)</mo></mrow></mrow></mrow></math>.
+The quadrature weight is</p>
+<table id="S0.Ex1" class="ltx_equation ltx_eqn_table">
+
+<tbody><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
+<td class="ltx_eqn_cell ltx_align_center"><math id="S0.Ex1.m1" class="ltx_Math" alttext="w_{0}=\int_{-1}^{1}\ell_{0}(x)\,dx=\int_{-1}^{1}1\,dx=2," display="block"><mrow><mrow><msub><mi>w</mi><mn>0</mn></msub><mo rspace="0.111em">=</mo><mrow><msubsup><mo>∫</mo><mrow><mo>−</mo><mn>1</mn></mrow><mn>1</mn></msubsup><mrow><msub><mi mathvariant="normal">ℓ</mi><mn>0</mn></msub><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow><mo lspace="0.170em">⁢</mo><mrow><mo rspace="0em">𝑑</mo><mi>x</mi></mrow></mrow></mrow><mo rspace="0.111em">=</mo><mrow><msubsup><mo>∫</mo><mrow><mo>−</mo><mn>1</mn></mrow><mn>1</mn></msubsup><mrow><mn>1</mn><mo lspace="0.170em">⁢</mo><mrow><mo rspace="0em">𝑑</mo><mi>x</mi></mrow></mrow></mrow><mo>=</mo><mn>2</mn></mrow><mo>,</mo></mrow></math></td>
+<td class="ltx_eqn_cell ltx_eqn_center_padright"></td>
+</tr></tbody>
+</table>
+<p class="ltx_p">so the interpolatory quadrature is</p>
+<table id="S0.Ex2" class="ltx_equation ltx_eqn_table">
+
+<tbody><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
+<td class="ltx_eqn_cell ltx_align_center"><math id="S0.Ex2.m1" class="ltx_Math" alttext="Q(f)=\int_{-1}^{1}p(x)\,dx=2f(0)." display="block"><mrow><mrow><mrow><mi>Q</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>f</mi><mo stretchy="false">)</mo></mrow></mrow><mo rspace="0.111em">=</mo><mrow><msubsup><mo>∫</mo><mrow><mo>−</mo><mn>1</mn></mrow><mn>1</mn></msubsup><mrow><mi>p</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow><mo lspace="0.170em">⁢</mo><mrow><mo rspace="0em">𝑑</mo><mi>x</mi></mrow></mrow></mrow><mo>=</mo><mrow><mn>2</mn><mo>⁢</mo><mi>f</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mn>0</mn><mo stretchy="false">)</mo></mrow></mrow></mrow><mo lspace="0em">.</mo></mrow></math></td>
+<td class="ltx_eqn_cell ltx_eqn_center_padright"></td>
+</tr></tbody>
+</table>
+<p class="ltx_p">This is the midpoint rule on <math id="p3.m6" class="ltx_Math" alttext="[-1,1]" display="inline"><mrow><mo stretchy="false">[</mo><mrow><mo>−</mo><mn>1</mn></mrow><mo>,</mo><mn>1</mn><mo stretchy="false">]</mo></mrow></math>.</p>
+</div>
+<div id="p4" class="ltx_para ltx_noindent">
+<p class="ltx_p">(b) We compare <math id="p4.m1" class="ltx_Math" alttext="Q" display="inline"><mi>Q</mi></math> and <math id="p4.m2" class="ltx_Math" alttext="I" display="inline"><mi>I</mi></math> on the monomials:</p>
+<table id="S0.Ex3" class="ltx_equation ltx_eqn_table">
+
+<tbody><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
+<td class="ltx_eqn_cell ltx_align_center"><math id="S0.Ex3.m1" class="ltx_Math" alttext="Q(1)=2=I(1),\qquad Q(x)=0=I(x),\qquad Q(x^{2})=0\neq\tfrac{2}{3}=\int_{-1}^{1}%
+x^{2}\,dx=I(x^{2})." display="block"><mrow><mrow><mrow><mrow><mi>Q</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mn>2</mn><mo>=</mo><mrow><mi>I</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></mrow></mrow><mo rspace="2.167em">,</mo><mrow><mrow><mi>Q</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mn>0</mn><mo>=</mo><mrow><mi>I</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow></mrow></mrow><mo rspace="2.167em">,</mo><mrow><mrow><mi>Q</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mn>0</mn><mo>≠</mo><mstyle displaystyle="false"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle><mo rspace="0.111em">=</mo><mrow><msubsup><mo>∫</mo><mrow><mo>−</mo><mn>1</mn></mrow><mn>1</mn></msubsup><mrow><msup><mi>x</mi><mn>2</mn></msup><mo lspace="0em">⁢</mo><mrow><mo rspace="0em">𝑑</mo><mi>x</mi></mrow></mrow></mrow><mo>=</mo><mrow><mi>I</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo stretchy="false">)</mo></mrow></mrow></mrow></mrow><mo lspace="0em">.</mo></mrow></math></td>
+<td class="ltx_eqn_cell ltx_eqn_center_padright"></td>
+</tr></tbody>
+</table>
+<p class="ltx_p">Since <math id="p4.m3" class="ltx_Math" alttext="\{1,x\}" display="inline"><mrow><mo stretchy="false">{</mo><mn>1</mn><mo>,</mo><mi>x</mi><mo stretchy="false">}</mo></mrow></math> is a basis for <math id="p4.m4" class="ltx_Math" alttext="\mathbb{P}_{1}" display="inline"><msub><mi>ℙ</mi><mn>1</mn></msub></math>, and <math id="p4.m5" class="ltx_Math" alttext="Q" display="inline"><mi>Q</mi></math> is exact on each of its elements,
+Lemma 4.2 implies that <math id="p4.m6" class="ltx_Math" alttext="Q" display="inline"><mi>Q</mi></math> is exact on <math id="p4.m7" class="ltx_Math" alttext="\mathbb{P}_{1}" display="inline"><msub><mi>ℙ</mi><mn>1</mn></msub></math> (and so also on <math id="p4.m8" class="ltx_Math" alttext="\mathbb{P}_{0}" display="inline"><msub><mi>ℙ</mi><mn>0</mn></msub></math>).
+This basis can be extended to a basis <math id="p4.m9" class="ltx_Math" alttext="\{1,x,x^{2}\}" display="inline"><mrow><mo stretchy="false">{</mo><mn>1</mn><mo>,</mo><mi>x</mi><mo>,</mo><msup><mi>x</mi><mn>2</mn></msup><mo stretchy="false">}</mo></mrow></math> for <math id="p4.m10" class="ltx_Math" alttext="\mathbb{P}_{2}" display="inline"><msub><mi>ℙ</mi><mn>2</mn></msub></math> by appending <math id="p4.m11" class="ltx_Math" alttext="x^{2}" display="inline"><msup><mi>x</mi><mn>2</mn></msup></math>.
+Since <math id="p4.m12" class="ltx_Math" alttext="0=Q(x^{2})\neq I(x^{2})&gt;0" display="inline"><mrow><mn>0</mn><mo>=</mo><mrow><mi>Q</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo stretchy="false">)</mo></mrow></mrow><mo>≠</mo><mrow><mi>I</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo stretchy="false">)</mo></mrow></mrow><mo>&gt;</mo><mn>0</mn></mrow></math>, <math id="p4.m13" class="ltx_Math" alttext="Q" display="inline"><mi>Q</mi></math> is not exact on <math id="p4.m14" class="ltx_Math" alttext="\mathbb{P}_{2}" display="inline"><msub><mi>ℙ</mi><mn>2</mn></msub></math>
+(and so not on <math id="p4.m15" class="ltx_Math" alttext="\mathbb{P}_{m}" display="inline"><msub><mi>ℙ</mi><mi>m</mi></msub></math> for any <math id="p4.m16" class="ltx_Math" alttext="m\geq 2" display="inline"><mrow><mi>m</mi><mo>≥</mo><mn>2</mn></mrow></math>, since <math id="p4.m17" class="ltx_Math" alttext="\mathbb{P}_{2}\subseteq\mathbb{P}_{m}" display="inline"><mrow><msub><mi>ℙ</mi><mn>2</mn></msub><mo>⊆</mo><msub><mi>ℙ</mi><mi>m</mi></msub></mrow></math>).
+Therefore, <math id="p4.m18" class="ltx_Math" alttext="Q" display="inline"><mi>Q</mi></math> is exact on <math id="p4.m19" class="ltx_Math" alttext="\mathbb{P}_{m}" display="inline"><msub><mi>ℙ</mi><mi>m</mi></msub></math> exactly when <math id="p4.m20" class="ltx_Math" alttext="m=0" display="inline"><mrow><mi>m</mi><mo>=</mo><mn>0</mn></mrow></math> or <math id="p4.m21" class="ltx_Math" alttext="m=1" display="inline"><mrow><mi>m</mi><mo>=</mo><mn>1</mn></mrow></math>.</p>
+</div>
+<div id="p5" class="ltx_para ltx_noindent">
+<p class="ltx_p">Note that being interpolatory with one point only guarantees exactness on <math id="p5.m1" class="ltx_Math" alttext="\mathbb{P}_{0}" display="inline"><msub><mi>ℙ</mi><mn>0</mn></msub></math>;
+the extra degree comes from the symmetric placement of <math id="p5.m2" class="ltx_Math" alttext="x_{0}" display="inline"><msub><mi>x</mi><mn>0</mn></msub></math> at the center of the interval,
+which makes <math id="p5.m3" class="ltx_Math" alttext="Q(x)=I(x)=0" display="inline"><mrow><mrow><mi>Q</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mrow><mi>I</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mn>0</mn></mrow></math>.
+
+
+</p>
+</div>
+<div id="p6" class="ltx_para ltx_noindent">
+<p class="ltx_p"><span class="ltx_text ltx_font_bold" style="font-size:173%;">2. </span>
+
+Let <math id="p6.m1" class="ltx_Math" alttext="x_{0}=0" display="inline"><mrow><msub><mi>x</mi><mn>0</mn></msub><mo>=</mo><mn>0</mn></mrow></math>, <math id="p6.m2" class="ltx_Math" alttext="x_{1}=h" display="inline"><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mi>h</mi></mrow></math>, and <math id="p6.m3" class="ltx_Math" alttext="c=h" display="inline"><mrow><mi>c</mi><mo>=</mo><mi>h</mi></mrow></math>.
+Derive the interpolatory finite difference scheme <math id="p6.m4" class="ltx_Math" alttext="D_{1}(f)\approx f^{\prime}(c)" display="inline"><mrow><mrow><msub><mi>D</mi><mn>1</mn></msub><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>f</mi><mo stretchy="false">)</mo></mrow></mrow><mo>≈</mo><mrow><msup><mi>f</mi><mo>′</mo></msup><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>c</mi><mo stretchy="false">)</mo></mrow></mrow></mrow></math> for these nodes.</p>
+</div>
+<div id="p7" class="ltx_para ltx_noindent">
+<p class="ltx_p"><span class="ltx_text ltx_font_bold" style="font-size:144%;">Solution. </span>
+
+The Lagrange polynomials for the nodes <math id="p7.m1" class="ltx_Math" alttext="\{0,h\}" display="inline"><mrow><mo stretchy="false">{</mo><mn>0</mn><mo>,</mo><mi>h</mi><mo stretchy="false">}</mo></mrow></math> are</p>
+<table id="S0.Ex4" class="ltx_equation ltx_eqn_table">
+
+<tbody><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
+<td class="ltx_eqn_cell ltx_align_center"><math id="S0.Ex4.m1" class="ltx_Math" alttext="\ell_{0}(x)=\frac{x-h}{0-h}=\frac{h-x}{h},\qquad\ell_{1}(x)=\frac{x-0}{h-0}=%
+\frac{x}{h}," display="block"><mrow><mrow><mrow><mrow><msub><mi mathvariant="normal">ℓ</mi><mn>0</mn></msub><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mfrac><mrow><mi>x</mi><mo>−</mo><mi>h</mi></mrow><mrow><mn>0</mn><mo>−</mo><mi>h</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>h</mi><mo>−</mo><mi>x</mi></mrow><mi>h</mi></mfrac></mrow><mo rspace="2.167em">,</mo><mrow><mrow><msub><mi mathvariant="normal">ℓ</mi><mn>1</mn></msub><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mfrac><mrow><mi>x</mi><mo>−</mo><mn>0</mn></mrow><mrow><mi>h</mi><mo>−</mo><mn>0</mn></mrow></mfrac><mo>=</mo><mfrac><mi>x</mi><mi>h</mi></mfrac></mrow></mrow><mo>,</mo></mrow></math></td>
+<td class="ltx_eqn_cell ltx_eqn_center_padright"></td>
+</tr></tbody>
+</table>
+<p class="ltx_p">with derivatives <math id="p7.m2" class="ltx_Math" alttext="\ell_{0}^{\prime}(x)=-1/h" display="inline"><mrow><mrow><msubsup><mi mathvariant="normal">ℓ</mi><mn>0</mn><mo>′</mo></msubsup><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mrow><mo>−</mo><mrow><mn>1</mn><mo>/</mo><mi>h</mi></mrow></mrow></mrow></math> and <math id="p7.m3" class="ltx_Math" alttext="\ell_{1}^{\prime}(x)=1/h" display="inline"><mrow><mrow><msubsup><mi mathvariant="normal">ℓ</mi><mn>1</mn><mo>′</mo></msubsup><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mrow><mn>1</mn><mo>/</mo><mi>h</mi></mrow></mrow></math>.
+The interpolatory weights are therefore</p>
+<table id="S0.Ex5" class="ltx_equation ltx_eqn_table">
+
+<tbody><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
+<td class="ltx_eqn_cell ltx_align_center"><math id="S0.Ex5.m1" class="ltx_Math" alttext="w_{0}^{(1)}=\ell_{0}^{\prime}(h)=-\frac{1}{h},\qquad w_{1}^{(1)}=\ell_{1}^{%
+\prime}(h)=\frac{1}{h}," display="block"><mrow><mrow><mrow><msubsup><mi>w</mi><mn>0</mn><mrow><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></msubsup><mo>=</mo><mrow><msubsup><mi mathvariant="normal">ℓ</mi><mn>0</mn><mo>′</mo></msubsup><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mrow><mo>−</mo><mfrac><mn>1</mn><mi>h</mi></mfrac></mrow></mrow><mo rspace="2.167em">,</mo><mrow><msubsup><mi>w</mi><mn>1</mn><mrow><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></msubsup><mo>=</mo><mrow><msubsup><mi mathvariant="normal">ℓ</mi><mn>1</mn><mo>′</mo></msubsup><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mfrac><mn>1</mn><mi>h</mi></mfrac></mrow></mrow><mo>,</mo></mrow></math></td>
+<td class="ltx_eqn_cell ltx_eqn_center_padright"></td>
+</tr></tbody>
+</table>
+<p class="ltx_p">and the finite difference scheme is</p>
+<table id="S0.Ex6" class="ltx_equation ltx_eqn_table">
+
+<tbody><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
+<td class="ltx_eqn_cell ltx_align_center"><math id="S0.Ex6.m1" class="ltx_Math" alttext="D_{1}(f)=w_{0}^{(1)}f(0)+w_{1}^{(1)}f(h)=\frac{f(h)-f(0)}{h}." display="block"><mrow><mrow><mrow><msub><mi>D</mi><mn>1</mn></msub><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>f</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mrow><mrow><msubsup><mi>w</mi><mn>0</mn><mrow><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></msubsup><mo>⁢</mo><mi>f</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mn>0</mn><mo stretchy="false">)</mo></mrow></mrow><mo>+</mo><mrow><msubsup><mi>w</mi><mn>1</mn><mrow><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></msubsup><mo>⁢</mo><mi>f</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo></mrow></mrow></mrow><mo>=</mo><mfrac><mrow><mrow><mi>f</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo></mrow></mrow><mo>−</mo><mrow><mi>f</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mn>0</mn><mo stretchy="false">)</mo></mrow></mrow></mrow><mi>h</mi></mfrac></mrow><mo lspace="0em">.</mo></mrow></math></td>
+<td class="ltx_eqn_cell ltx_eqn_center_padright"></td>
+</tr></tbody>
+</table>
+<p class="ltx_p">Equivalently, the interpolating polynomial <math id="p7.m4" class="ltx_Math" alttext="p(x)=f(0)\ell_{0}(x)+f(h)\ell_{1}(x)" display="inline"><mrow><mrow><mi>p</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mrow><mrow><mi>f</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mn>0</mn><mo stretchy="false">)</mo></mrow><mo>⁢</mo><msub><mi mathvariant="normal">ℓ</mi><mn>0</mn></msub><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow></mrow><mo>+</mo><mrow><mi>f</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo></mrow><mo>⁢</mo><msub><mi mathvariant="normal">ℓ</mi><mn>1</mn></msub><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow></mrow></mrow></mrow></math> is the secant
+line through <math id="p7.m5" class="ltx_Math" alttext="(0,f(0))" display="inline"><mrow><mo stretchy="false">(</mo><mn>0</mn><mo>,</mo><mrow><mi>f</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mn>0</mn><mo stretchy="false">)</mo></mrow></mrow><mo stretchy="false">)</mo></mrow></math> and <math id="p7.m6" class="ltx_Math" alttext="(h,f(h))" display="inline"><mrow><mo stretchy="false">(</mo><mi>h</mi><mo>,</mo><mrow><mi>f</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo></mrow></mrow><mo stretchy="false">)</mo></mrow></math>, and <math id="p7.m7" class="ltx_Math" alttext="D_{1}(f)=p^{\prime}(h)" display="inline"><mrow><mrow><msub><mi>D</mi><mn>1</mn></msub><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>f</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mrow><msup><mi>p</mi><mo>′</mo></msup><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo></mrow></mrow></mrow></math> is its slope.
+Since <math id="p7.m8" class="ltx_Math" alttext="c=h" display="inline"><mrow><mi>c</mi><mo>=</mo><mi>h</mi></mrow></math> is the right endpoint, this is the backward difference approximation of <math id="p7.m9" class="ltx_Math" alttext="f^{\prime}(h)" display="inline"><mrow><msup><mi>f</mi><mo>′</mo></msup><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo></mrow></mrow></math>.
+It is exact on <math id="p7.m10" class="ltx_Math" alttext="\mathbb{P}_{1}" display="inline"><msub><mi>ℙ</mi><mn>1</mn></msub></math>.
+
+
+</p>
+</div>
+</article>
+</div>
+<footer class="ltx_page_footer">
+<div class="ltx_page_logo">Generated  on Tue Nov 24 10:59:15 2026 by <a href="http://dlmf.nist.gov/LaTeXML/" class="ltx_LaTeXML_logo"><span style="letter-spacing:-0.2em; margin-right:0.1em;">L<span class="ltx_font_smallcaps" style="position:relative; bottom:2.2pt;">a</span>T<span class="ltx_font_smallcaps" style="font-size:120%;position:relative; bottom:-0.2ex;">e</span></span><span style="font-size:90%; position:relative; bottom:-0.2ex;">XML</span><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg==" alt="Mascot Sammy"></a>
+</div></footer>
+</div>
+</body>
+</html>
